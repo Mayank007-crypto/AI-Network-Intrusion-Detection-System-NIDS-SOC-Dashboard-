@@ -4,7 +4,8 @@ A real-time network anomaly detection and Security Operations Center (SOC) dashb
 
 Instead of relying on black-box ML wrappers, this project implements a **60-Tree CART Random Forest Classifier from scratch in NumPy** (using Gini Impurity, bootstrap aggregating, and majority voting) to classify network flows and generate prioritized SOC mitigation actions.
 
-![AI NIDS SOC Dashboard Demo](demo.png)
+![AI NIDS SOC Dashboard Demo](demo.png.jpeg)
+
 
 ## 🚀 Key Features
 - **Pure-NumPy Random Forest Engine (`model.py`):** Custom CART decision tree builder using Gini Impurity ($1 - \sum p_i^2$) and random feature subsampling ($\sqrt{d}$), achieving **~98–100% test accuracy** on NSL-KDD/CIC-IDS2017-modeled network flow features.
