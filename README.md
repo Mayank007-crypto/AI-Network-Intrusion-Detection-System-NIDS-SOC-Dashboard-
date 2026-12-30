@@ -4,7 +4,12 @@ A real-time network anomaly detection and Security Operations Center (SOC) dashb
 
 Instead of relying on black-box ML wrappers, this project implements a **60-Tree CART Random Forest Classifier from scratch in NumPy** (using Gini Impurity, bootstrap aggregating, and majority voting) to classify network flows and generate prioritized SOC mitigation actions.
 
-![AI NIDS SOC Dashboard Demo](demo.png.jpeg)
+### 📡 Live Network Traffic Simulation Mode
+![AI NIDS Live Simulation Dashboard](demo.png)
+
+### 📂 Custom CSV Log Ingestion & Threat Triage
+![AI NIDS Custom CSV Log Analysis](csv_demo.png)
+
 
 
 ## 🚀 Key Features
